@@ -17,4 +17,4 @@ def multiplicar():
         return jsonify({"error": "Parámetros inválidos"}), 400
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run("0.0.0.0",5000,debug=True)
